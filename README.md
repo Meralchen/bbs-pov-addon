@@ -1,4 +1,6 @@
-# BBS FS FOV by Meralchen, GlaxiumDev
+# BBS FS FOV
+
+by Meralchen and GlaxiumDev
 
 **BBS FS FOV** (fork of BBS-POV) is a **BBS FS 2.7** add-on for **Minecraft 1.21.1** that lets you record, customize, and animate the Minecraft hotbar, hands, GUIs, and other first-person elements for your BBS films and replays.
 
@@ -113,5 +115,5 @@ The built add-on is written to `build/libs/` (`BBS-FS-FOV-1.2.2-1.21.1.jar`).
 
 ## Credits
 
-- **BBS FS FOV name, Minecraft 1.21.1 port, crash fixes, and maintenance:** [Meralchen](https://github.com/Meralchen)
+- **BBS FS FOV by Meralchen and GlaxiumDev:** Minecraft 1.21.1 port, crash fixes, and maintenance by [Meralchen](https://github.com/Meralchen)
 - **Original BBS-POV add-on:** GlaxiumDev and [busyflow](https://github.com/busyflow/bbs-pov-addon)

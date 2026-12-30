@@ -12,7 +12,7 @@ jobs:
         run: |
           set -euo pipefail
           curl -fsSL --retry 3 -o /tmp/source.zip "https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.2-1.21.1/bbs-pov-addon-1.2.2-1.21.1-source.zip"
-          echo "22afd7033a864d68bd1a294ac2b24ed9b1630bf7b4223f5a58648490dbc7a082  /tmp/source.zip" | sha256sum -c -
+          echo "708024a093d39ed12702b38c719f799963fb43d3804f6c9ec20aa4d2a2069b2d  /tmp/source.zip" | sha256sum -c -
           unzip -q -o /tmp/source.zip -d .
           rm -f .github/workflows/import-source.yml
           git config user.name "Meralchen"

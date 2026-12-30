@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "bbs_pov",
   "version": "${version}",
-  "name": "BBS FS FOV by Meralchen, GlaxiumDev",
+  "name": "BBS FS FOV",
   "description": "BBS FS FOV adds an actor-based POV Editor with automatically recorded HUD and hand keyframes to BBS FS.",
   "authors": [
     "Meralchen",
