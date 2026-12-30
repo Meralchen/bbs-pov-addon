@@ -1,8 +1,8 @@
-# BBS-POV
+# BBS FS FOV by Meralchen, GlaxiumDev
 
-**BBS-POV** is a **BBS FS 2.7** add-on for **Minecraft 1.21.1** that lets you record, customize, and animate the Minecraft hotbar, hands, GUIs, and other first-person elements for your BBS films and replays.
+**BBS FS FOV** (fork of BBS-POV) is a **BBS FS 2.7** add-on for **Minecraft 1.21.1** that lets you record, customize, and animate the Minecraft hotbar, hands, GUIs, and other first-person elements for your BBS films and replays.
 
-This is a fork of [busyflow/bbs-pov-addon](https://github.com/busyflow/bbs-pov-addon) (original by GlaxiumDev), ported to Minecraft 1.21.1 and BBS FS 2.7 for 1.21.1.
+This is a fork of [busyflow/bbs-pov-addon](https://github.com/busyflow/bbs-pov-addon) (original by GlaxiumDev), renamed to **BBS FS FOV** and ported to Minecraft 1.21.1 and BBS FS 2.7 for 1.21.1 by Meralchen.
 
 ## Features
 
@@ -37,7 +37,7 @@ Lets you attach and animate custom model limbs and body parts in first person.
 This is useful when you want more than the normal vanilla player arms and need custom models or extra animated parts in the POV view.
 
 ### POV Settings
-BBS-POV adds its own section inside the normal BBS Settings.
+BBS FS FOV adds its own section inside the normal BBS Settings.
 
 Available options include:
 
@@ -81,8 +81,8 @@ This is useful for quickly checking how the final POV shot feels without going t
 
 ## Download
 
-- [BBS-POV-1.2.1-1.21.1.jar](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.1-1.21.1/BBS-POV-1.2.1-1.21.1.jar)
-- [Source code (zip)](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.1-1.21.1/bbs-pov-addon-1.2.1-1.21.1-source.zip)
+- [BBS-FS-FOV-1.2.2-1.21.1.jar](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.2-1.21.1/BBS-FS-FOV-1.2.2-1.21.1.jar)
+- [Source code (zip)](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.2-1.21.1/bbs-pov-addon-1.2.2-1.21.1-source.zip)
 
 Put the jar in your Minecraft `mods` folder together with BBS FS 2.7 for 1.21.1.
 
@@ -104,7 +104,7 @@ Then run:
 ./gradlew build
 ```
 
-The built add-on is written to `build/libs/` (`BBS-POV-1.2.1-1.21.1.jar`).
+The built add-on is written to `build/libs/` (`BBS-FS-FOV-1.2.2-1.21.1.jar`).
 
 ## Docs
 
@@ -113,5 +113,5 @@ The built add-on is written to `build/libs/` (`BBS-POV-1.2.1-1.21.1.jar`).
 
 ## Credits
 
+- **BBS FS FOV name, Minecraft 1.21.1 port, crash fixes, and maintenance:** [Meralchen](https://github.com/Meralchen)
 - **Original BBS-POV add-on:** GlaxiumDev and [busyflow](https://github.com/busyflow/bbs-pov-addon)
-- **Minecraft 1.21.1 and BBS FS 2.7 port, crash fixes, and maintenance:** [Meralchen](https://github.com/Meralchen)

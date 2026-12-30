@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "id": "bbs_pov",
   "version": "${version}",
-  "name": "BBS-POV",
-  "description": "Adds an actor-based POV Editor with automatically recorded HUD and hand keyframes to BBS FS.",
+  "name": "BBS FS FOV by Meralchen, GlaxiumDev",
+  "description": "BBS FS FOV adds an actor-based POV Editor with automatically recorded HUD and hand keyframes to BBS FS.",
   "authors": [
+    "Meralchen",
     "GlaxiumDev"
   ],
   "contact": {
@@ -29,8 +30,5 @@
     "java": ">=21",
     "minecraft": "~1.21.1",
     "bbs": ">=2.7-1.21.1"
-  },
-  "contributors": [
-    "Meralchen"
-  ]
+  }
 }
