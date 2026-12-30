@@ -4,7 +4,9 @@
   "version": "${version}",
   "name": "BBS-POV",
   "description": "Adds an actor-based POV Editor with automatically recorded HUD and hand keyframes to BBS FS.",
-  "authors": ["GlaxiumDev"],
+  "authors": [
+    "GlaxiumDev"
+  ],
   "contact": {
     "homepage": "https://github.com/Meralchen/bbs-pov-addon",
     "sources": "https://github.com/Meralchen/bbs-pov-addon",
@@ -27,5 +29,8 @@
     "java": ">=21",
     "minecraft": "~1.21.1",
     "bbs": ">=2.7-1.21.1"
-  }
+  },
+  "contributors": [
+    "Meralchen"
+  ]
 }

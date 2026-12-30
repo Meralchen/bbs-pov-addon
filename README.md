@@ -4,13 +4,6 @@
 
 This is a fork of [busyflow/bbs-pov-addon](https://github.com/busyflow/bbs-pov-addon) (original by GlaxiumDev), ported to Minecraft 1.21.1 and BBS FS 2.7 for 1.21.1.
 
-## Download
-
-- [BBS-POV-1.2.0-1.21.1.jar](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.0-1.21.1/BBS-POV-1.2.0-1.21.1.jar)
-- [Source code (ZIP)](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.0-1.21.1/bbs-pov-addon-1.2.0-1.21.1-source.zip)
-
-> The complete ported source tree is in the source ZIP asset. To copy it into this repository, start the **Import source** workflow manually (Actions -> Import source -> Run workflow).
-
 ## Features
 
 ### POV Editor
@@ -58,7 +51,7 @@ Supports clean F4 video recording while keeping the fake POV GUI and hotbar visi
 
 The vanilla Minecraft UI is kept out of the way so the recorded result matches the POV setup instead of showing duplicate UI elements.
 
-### Replay Recording Keyframe Baking - Right Alt
+### Replay Recording Keyframe Baking — Right Alt
 While recording a replay, press **Right Alt** to bake live POV behavior into editable keyframes.
 
 This can include things such as:
@@ -70,7 +63,7 @@ This can include things such as:
 
 The recorded result can then be edited later in the POV Editor.
 
-### First-Person Playback - Right Ctrl
+### First-Person Playback — Right Ctrl
 Press **Right Ctrl** to instantly preview the recorded POV animation and camera movement from the player's first-person view.
 
 This is useful for quickly checking how the final POV shot feels without going through a full render.
@@ -85,6 +78,13 @@ This is useful for quickly checking how the final POV shot feels without going t
 6. Use **POV Camera Mode** or a **POV Camera Clip** for the first-person shot.
 7. Press **Right Ctrl** to preview the POV playback.
 8. Use **F4** when you are ready to record the final result.
+
+## Download
+
+- [BBS-POV-1.2.1-1.21.1.jar](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.1-1.21.1/BBS-POV-1.2.1-1.21.1.jar)
+- [Source code (zip)](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.1-1.21.1/bbs-pov-addon-1.2.1-1.21.1-source.zip)
+
+Put the jar in your Minecraft `mods` folder together with BBS FS 2.7 for 1.21.1.
 
 ## Requirements
 
@@ -104,9 +104,14 @@ Then run:
 ./gradlew build
 ```
 
-The built add-on is written to `build/libs/` (`BBS-POV-1.2.0-1.21.1.jar`).
+The built add-on is written to `build/libs/` (`BBS-POV-1.2.1-1.21.1.jar`).
 
 ## Docs
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Save format (frozen IDs)](docs/SAVE_FORMAT.md)
+
+## Credits
+
+- **Original BBS-POV add-on:** GlaxiumDev and [busyflow](https://github.com/busyflow/bbs-pov-addon)
+- **Minecraft 1.21.1 and BBS FS 2.7 port, crash fixes, and maintenance:** [Meralchen](https://github.com/Meralchen)
