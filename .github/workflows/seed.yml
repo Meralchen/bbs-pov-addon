@@ -1,0 +1,24 @@
+name: Import source
+on:
+  push:
+    paths:
+      - '.github/workflows/seed.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import BBS-POV 1.2.0 source
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o /tmp/source.zip "https://envs.sh/ScqI2X1J.zip"
+          echo "5a6c5e267256cd02f6756dabbfe8f4230c29a63b90418b5e6b8b336468c684a4  /tmp/source.zip" | sha256sum -c -
+          unzip -q -o /tmp/source.zip -d .
+          rm -f .github/workflows/seed.yml
+          git config user.name "Meralchen"
+          git config user.email "Meralchen@users.noreply.github.com"
+          git add -A
+          git commit -m "BBS-POV 1.2.0: port to Minecraft 1.21.1 and BBS FS 2.7"
+          git push origin HEAD:main
