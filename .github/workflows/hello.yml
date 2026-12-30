@@ -1,0 +1,9 @@
+name: hello
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  hi:
+    runs-on: self-hosted
+    steps:
+      - run: echo hi
