@@ -8,15 +8,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Import BBS FS FOV 1.2.2 source
+      - name: Import BBS FS FOV 1.2.3 source
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 -o /tmp/source.zip "https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.2-1.21.1/bbs-pov-addon-1.2.2-1.21.1-source.zip"
-          echo "708024a093d39ed12702b38c719f799963fb43d3804f6c9ec20aa4d2a2069b2d  /tmp/source.zip" | sha256sum -c -
+          curl -fsSL --retry 3 -o /tmp/source.zip "https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.3-1.21.1/bbs-pov-addon-1.2.3-1.21.1-source.zip"
+          echo "de1e6799b11995033209af56d3f8c2d13150f848e6d0ade9d7702a0f94091c57  /tmp/source.zip" | sha256sum -c -
           unzip -q -o /tmp/source.zip -d .
           rm -f .github/workflows/import-source.yml
           git config user.name "Meralchen"
           git config user.email "Meralchen@users.noreply.github.com"
           git add -A
-          git commit -m "Import BBS FS FOV 1.2.2 source (Minecraft 1.21.1, BBS FS 2.7)"
+          git commit -m "Import BBS FS FOV 1.2.3 source (Minecraft 1.21.1, BBS FS 2.7)"
           git push origin HEAD:main

@@ -83,8 +83,8 @@ This is useful for quickly checking how the final POV shot feels without going t
 
 ## Download
 
-- [BBS-FS-FOV-1.2.2-1.21.1.jar](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.2-1.21.1/BBS-FS-FOV-1.2.2-1.21.1.jar)
-- [Source code (zip)](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.2-1.21.1/bbs-pov-addon-1.2.2-1.21.1-source.zip)
+- [BBS-FS-FOV-1.2.3-1.21.1.jar](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.3-1.21.1/BBS-FS-FOV-1.2.3-1.21.1.jar)
+- [Source code (zip)](https://github.com/Meralchen/bbs-pov-addon/releases/download/v1.2.3-1.21.1/bbs-pov-addon-1.2.3-1.21.1-source.zip)
 
 Put the jar in your Minecraft `mods` folder together with BBS FS 2.7 for 1.21.1.
 
@@ -106,7 +106,7 @@ Then run:
 ./gradlew build
 ```
 
-The built add-on is written to `build/libs/` (`BBS-FS-FOV-1.2.2-1.21.1.jar`).
+The built add-on is written to `build/libs/` (`BBS-FS-FOV-1.2.3-1.21.1.jar`).
 
 ## Docs
 
